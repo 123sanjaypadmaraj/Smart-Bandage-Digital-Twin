@@ -21,11 +21,11 @@ export function GuideTab({ section }: { section: string }) {
     <div className="guide">
       <nav aria-label="Guide sections"><ol>{TOC.map(([id, t]) => <li key={id}><a href={`#guide/${id}`} aria-current={section === id || undefined}>{t}</a></li>)}</ol></nav>
       <article>
-        <h1>Everything about the Smart Bandage</h1>
+        <h1>Everything about Smart Sense</h1>
 
         <section id="what">
           <h2>What it is</h2>
-          <p>The Smart Bandage is a wound dressing with sensors in it. It stays on for several days, checks the wound every 30 seconds, and warns when bacteria are building up. The aim is to notice an infection without removing the dressing.</p>
+          <p>Smart Sense is a wound dressing with sensors in it. It stays on for several days, checks the wound every 30 seconds, and warns when bacteria are building up. The aim is to notice an infection without removing the dressing.</p>
           <p>This site is its digital twin: a 3D model driven by a physics simulation of the dressing, the sensors, the electronics and the wound. It runs entirely in your browser.</p>
           <p className="callout">No physical bandage has been built or tested yet. The numbers are realistic estimates chosen for the simulation, not measurements. Nothing here is medical advice.</p>
         </section>

@@ -1,6 +1,6 @@
-# Smart Bandage: 3D digital twin
+# Smart Sense: 3D digital twin
 
-A standalone website that explains the Smart Bandage to anyone. It has no backend, login, database or
+A standalone website that explains the Smart Sense bandage to anyone. It has no backend, login, database or
 environment variables, and it does not depend on the main Smart Sense project.
 
 | Tab | What it shows |

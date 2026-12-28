@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Standalone 3D digital twin of the Smart Bandage: every part, every parameter, no backend.",
+  "description": "Standalone 3D digital twin of the Smart Sense bandage: every part, every parameter, no backend.",
   "engines": {
     "node": ">=20.19"
   },
